@@ -18,6 +18,7 @@
   },
   "license": "Apache-2.0",
   "exports": {
+    "types": "./index.d.ts",
     "require": "./index.js",
     "import": "./.esm-wrapper.mjs"
   },
